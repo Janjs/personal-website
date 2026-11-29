@@ -115,16 +115,16 @@ export const portfolioProjects: Project[] = [
   },
   {
     name: "Tiny Utrecht",
-    tag: "Pixel-art map",
+    tag: "Paper-craft city map",
     liveUrl: "https://tiny-utrecht.janjs.dev/",
     iconSrc: "/project-icons/tiny-utrecht.svg",
     github: "tiny-utrecht",
     kind: "web",
     screenshotSrc: tinyUtrechtScreenshot,
     description:
-      "Isometric pixel-art map of central Utrecht, inspired by Boris Starkov's tiny.london.",
-    chips: ["Web App", "Maps", "Pixel art"],
-    techStack: ["Python", "Gemini", "OpenSeadragon"],
+      "Isometric paper-craft map of the whole of Utrecht, drawn from Google's 3D city with a FLUX LoRA I trained. Inspired by Boris Starkov's tiny.london.",
+    chips: ["Web App", "Maps", "Generative art"],
+    techStack: ["Python", "FLUX", "Gemini", "OpenSeadragon"],
   },
   {
     name: "Heighliner",

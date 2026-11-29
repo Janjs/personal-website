@@ -1,8 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 6 6" shape-rendering="crispEdges">
-  <rect width="6" height="6" fill="#d21f26"/>
-  <rect width="5" height="1" fill="#fff"/>
-  <rect y="1" width="4" height="1" fill="#fff"/>
-  <rect y="2" width="3" height="1" fill="#fff"/>
-  <rect y="3" width="2" height="1" fill="#fff"/>
-  <rect y="4" width="1" height="1" fill="#fff"/>
-</svg>
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><defs><filter id='c' x='-20%' y='-20%' width='140%' height='150%'><feDropShadow dx='0' dy='0.8' stdDeviation='0.7' flood-color='#5a2a10' flood-opacity='0.45'/></filter></defs><g transform='rotate(-4 16 16)'><rect x='3' y='3' width='26' height='26' rx='2' fill='#fffdf8' stroke='#c9b9a0' stroke-width='1.2' filter='url(#c)'/><path d='M29 3v24a2 2 0 0 1-2 2H3Z' fill='#cc2a2c' filter='url(#c)'/></g></svg>
