@@ -1,6 +1,7 @@
 import type { StaticImageData } from "next/image";
 
 import cinema3dSeatSelectionScreenshot from "@/public/project-screenshots/cinema-3d-seat-selection.jpeg";
+import bicialertaScreenshot from "@/public/project-screenshots/bicialerta.jpeg";
 import chordwiseScreenshot from "@/public/project-screenshots/chordwise.png";
 import heighlinerScreenshot from "@/public/project-screenshots/heighliner.png";
 import highlightsAiScreenshot from "@/public/project-screenshots/highlights-ai.jpeg";
@@ -60,33 +61,6 @@ export function findProjects(query: string) {
 
 export const portfolioProjects: Project[] = [
   {
-    name: "Stroop",
-    tag: "Generative Audio",
-    liveUrl: "https://stroop.app",
-    iconSrc: "/project-icons/stroop.svg",
-    github: "stroop",
-    kind: "web",
-    iconWrapperClass: "bg-[#f4fbfb] p-0.5 dark:bg-[#1d4c4f]",
-    screenshotSrc: stroopScreenshot,
-    description: "Generate and experiment with Strudel live-coding music snippets with AI-assisted prompting.",
-    chips: ["Web App", "Audio", "Generative"],
-    techStack: ["Next.js", "TypeScript", "Strudel", "OpenRouter", "Convex"],
-  },
-  {
-    name: "3D Seat Selection",
-    tag: "Cinema Experience Demo",
-    liveUrl: "https://cinema.janjs.dev",
-    iconSrc: "/project-icons/cinema-camera.png",
-    github: "cinema-3d-seat-selection",
-    kind: "web",
-    iconWrapperClass: "bg-[#f9efd3] p-1 dark:bg-[#d4af57]",
-    screenshotSrc: cinema3dSeatSelectionScreenshot,
-    description:
-      "Interactive 3D cinema seat picker that lets you preview seats from their actual viewpoint in a stylized auditorium.",
-    chips: ["Web App", "3D", "Interactive"],
-    techStack: ["Three.js", "Vite"],
-  },
-  {
     name: "Scandrop MCP",
     tag: "Spatial AI",
     liveUrl: null,
@@ -125,6 +99,46 @@ export const portfolioProjects: Project[] = [
       "Isometric paper-craft map of the whole of Utrecht, drawn from Google's 3D city with a FLUX LoRA I trained. Inspired by Boris Starkov's tiny.london.",
     chips: ["Web App", "Maps", "Generative art"],
     techStack: ["Python", "FLUX", "Gemini", "OpenSeadragon"],
+  },
+  {
+    name: "Stroop",
+    tag: "Generative Audio",
+    liveUrl: "https://stroop.app",
+    iconSrc: "/project-icons/stroop.svg",
+    github: "stroop",
+    kind: "web",
+    iconWrapperClass: "bg-[#f4fbfb] p-0.5 dark:bg-[#1d4c4f]",
+    screenshotSrc: stroopScreenshot,
+    description: "Generate and experiment with Strudel live-coding music snippets with AI-assisted prompting.",
+    chips: ["Web App", "Audio", "Generative"],
+    techStack: ["Next.js", "TypeScript", "Strudel", "OpenRouter", "Convex"],
+  },
+  {
+    name: "3D Seat Selection",
+    tag: "Cinema Experience Demo",
+    liveUrl: "https://cinema.janjs.dev",
+    iconSrc: "/project-icons/cinema-camera.png",
+    github: "cinema-3d-seat-selection",
+    kind: "web",
+    iconWrapperClass: "bg-[#f9efd3] p-1 dark:bg-[#d4af57]",
+    screenshotSrc: cinema3dSeatSelectionScreenshot,
+    description:
+      "Interactive 3D cinema seat picker that lets you preview seats from their actual viewpoint in a stylized auditorium.",
+    chips: ["Web App", "3D", "Interactive"],
+    techStack: ["Three.js", "Vite"],
+  },
+  {
+    name: "BiciAlerta",
+    tag: "Cyclist alerts for drivers",
+    liveUrl: "https://bicialerta.janjs.dev",
+    iconSrc: "/project-icons/bicialerta.svg",
+    github: "bicialerta",
+    kind: "web",
+    screenshotSrc: bicialertaScreenshot,
+    description:
+      "Concept app that shares a cyclist's live position so drivers nearby get a heads-up in their navigation app before the rider comes into view.",
+    chips: ["Web App", "Road safety", "Concept"],
+    techStack: ["HTML", "CSS", "JavaScript", "nginx GeoIP2"],
   },
   {
     name: "Heighliner",
