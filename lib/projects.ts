@@ -25,6 +25,9 @@ export type Project = {
   github: string;
   kind: ProjectKind;
   iconWrapperClass?: string;
+  /** Show a live GitHub star count for this repo. */
+  showStars?: boolean;
+  /** Filled at render time by `withGithubStars`. */
   stars?: number;
   screenshotSrc?: string | StaticImageData;
   description: string;
@@ -34,6 +37,28 @@ export type Project = {
 
 export function projectHref(project: Project) {
   return project.liveUrl ?? `https://github.com/Janjs/${project.github}`;
+}
+
+async function fetchGithubStars(repo: string): Promise<number | undefined> {
+  try {
+    const res = await fetch(`https://api.github.com/repos/Janjs/${repo}`, {
+      headers: { Accept: "application/vnd.github+json" },
+      next: { revalidate: 60 * 60 * 24 * 7 },
+    });
+    if (!res.ok) return undefined;
+    const data: { stargazers_count?: unknown } = await res.json();
+    return typeof data.stargazers_count === "number" ? data.stargazers_count : undefined;
+  } catch {
+    return undefined;
+  }
+}
+
+export async function withGithubStars(projects: Project[]): Promise<Project[]> {
+  return Promise.all(
+    projects.map(async (project) =>
+      project.showStars ? { ...project, stars: await fetchGithubStars(project.github) } : project,
+    ),
+  );
 }
 
 export function normalizeProjectKey(value: string) {
@@ -68,7 +93,7 @@ export const portfolioProjects: Project[] = [
     github: "scandrop-mcp",
     kind: "mcp",
     iconWrapperClass: "bg-[#f4fdf9] p-0.5 dark:bg-[#154842]",
-    stars: 39,
+    showStars: true,
     screenshotSrc: scandropMcpScreenshot,
     description: "MCP server that helps LLMs reason about and interact with 3D spatial environments.",
     chips: ["MCP", "Spatial", "3D"],
@@ -82,6 +107,7 @@ export const portfolioProjects: Project[] = [
     darkIconSrc: "/project-icons/music-as-code-dark.png",
     github: "music-as-code",
     kind: "skill",
+    showStars: true,
     screenshotSrc: musicAsCodeScreenshot,
     description: "Agent skills that turn natural-language music requests into local Strudel, LilyPond, or SuperCollider files.",
     chips: ["Skills", "Music", "Live-coding"],

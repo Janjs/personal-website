@@ -10,7 +10,7 @@ import {
   type AboutGlobeEntry,
   type AboutGlobeItem,
 } from "@/components/about-globe-section";
-import { portfolioProjects } from "@/lib/projects";
+import { portfolioProjects, withGithubStars } from "@/lib/projects";
 import { HugeiconsIcon } from "@hugeicons/react";
 import {
   AiBrain01Icon,
@@ -273,7 +273,8 @@ function SkillsContent() {
   ))}</div>;
 }
 
-export default function Home() {
+export default async function Home() {
+  const projectsWithStars = await withGithubStars(portfolioProjects);
   return (
     <PortfolioShell sidebar={
       <div className="sidebar-intro" id="intro">
@@ -299,7 +300,7 @@ export default function Home() {
         <AboutGlobeSection items={aboutItems} entries={aboutEntries} />
       </Column>
       <Column id="projects" title="Selected projects">
-        <ProjectsExpandableList projects={portfolioProjects} />
+        <ProjectsExpandableList projects={projectsWithStars} />
       </Column>
       <Column id="workspace" title="Workspace">
         <RoomSection />
