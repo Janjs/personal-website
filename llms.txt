@@ -41,9 +41,11 @@ Projects
 1. Scandrop MCP
    - Type: MCP server
    - Tagline: Spatial AI
-   - Summary: MCP server that helps LLMs reason about and interact with 3D spatial environments
-   - Tech: TypeScript, MCP, 3D Processing
-   - GitHub: https://github.com/Janjs/scandrop-mcp
+   - Summary: MCP server for understanding floor plans and 3D spaces. Give any LLM a 3D scan and ask about the room
+   - Tech: Python, MCP, Next.js, Three.js
+   - Links:
+     - Live: https://scandrop.janjs.dev/
+     - GitHub: https://github.com/Janjs/scandrop-mcp
    - Extra UI metadata: 39 GitHub stars shown in the app
 
 

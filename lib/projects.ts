@@ -88,16 +88,17 @@ export const portfolioProjects: Project[] = [
   {
     name: "Scandrop MCP",
     tag: "Spatial AI",
-    liveUrl: null,
+    liveUrl: "https://scandrop.janjs.dev/",
     iconSrc: "/project-icons/scandrop.svg",
     github: "scandrop-mcp",
     kind: "mcp",
-    iconWrapperClass: "bg-[#f4fdf9] p-0.5 dark:bg-[#154842]",
+    iconWrapperClass: "bg-[#eef3fc] p-0.5 dark:bg-[#eef3fc]",
     showStars: true,
     screenshotSrc: scandropMcpScreenshot,
-    description: "MCP server that helps LLMs reason about and interact with 3D spatial environments.",
+    description:
+      "MCP server for understanding floor plans and 3D spaces. Give any LLM a 3D scan and ask about the room.",
     chips: ["MCP", "Spatial", "3D"],
-    techStack: ["TypeScript", "MCP", "3D Processing"],
+    techStack: ["Python", "MCP", "Next.js", "Three.js"],
   },
   {
     name: "Music as Code",
